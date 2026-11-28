@@ -1,0 +1,12 @@
+Scan Report for example.com - 2026-11-28 11:28:03.521840
+[VULNERABLE] No HSTS! -20 points
+[INFO] No cookie on homepage.
+[VULNERABLE] No CSP -20 points
+[VULNERABLE] No X-Frame-Options -15 points
+[OPEN] Port 80 is OPEN
+[OPEN] Port 443 is OPEN
+[CLOSED] Port 22 is closed
+[CLOSED] Port 21 is closed
+[OPEN] Port 8080 is OPEN -10 points (risky port)
+FINAL SCORE: 35/100
+GRADE: F DANGEROUS - Vulnerable!

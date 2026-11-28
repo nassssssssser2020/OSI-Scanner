@@ -1,0 +1,19 @@
+Scan Report for github.com - 2026-11-27 11:40:09.680403
+==================================================
+[SAFE] HSTS Found: max-age=31536000; includeSubdomains; preload
+Cookie [CRITICAL-SESSION]: _gh_sess
+  [SAFE] _gh_sess has Secure
+  [SAFE] _gh_sess has HttpOnly
+Cookie [INFO-TRACKING]: _octo
+  [SAFE] _octo has Secure
+  [LOW] _octo Missing HttpOnly - OK, not a session cookie
+Cookie [INFO-TRACKING]: logged_in
+  [SAFE] logged_in has Secure
+  [SAFE] logged_in has HttpOnly
+[SAFE] CSP Found
+[SAFE] X-Frame-Options: deny
+[OPEN] Port 80 is OPEN
+[OPEN] Port 443 is OPEN
+[OPEN] Port 22 is OPEN
+[CLOSED] Port 21 is closed
+[CLOSED] Port 8080 is closed
